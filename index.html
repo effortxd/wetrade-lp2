@@ -186,23 +186,6 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1rem 3
 .lb-foot a{font-size:0.78rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--orange);border-bottom:1px solid rgba(250,80,0,0.3);padding-bottom:3px;transition:all 0.2s}
 .lb-foot a:hover{color:var(--amber);border-color:var(--amber)}
 
-/* ═══ FAQ ═══ */
-.faq-list{max-width:780px;margin:0 auto}
-.faq{border-bottom:1px solid var(--border)}
-.faq-q{display:flex;justify-content:space-between;align-items:center;padding:1.3rem 0;cursor:pointer;width:100%;text-align:left}
-.faq-q:hover .faq-qt{color:var(--orange)}
-.faq-qt{font-size:0.98rem;font-weight:700;color:var(--white);flex:1;padding-right:1.5rem;transition:color 0.2s}
-.faq-icon{width:30px;height:30px;border-radius:50%;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all 0.3s;position:relative}
-.faq-icon::before,.faq-icon::after{content:'';position:absolute;background:var(--muted2);border-radius:1px;transition:all 0.3s}
-.faq-icon::before{width:11px;height:1.5px}
-.faq-icon::after{width:1.5px;height:11px}
-.faq.open .faq-icon{background:var(--orange);border-color:var(--orange)}
-.faq.open .faq-icon::before,.faq.open .faq-icon::after{background:#fff}
-.faq.open .faq-icon::after{transform:rotate(90deg)}
-.faq-a{max-height:0;overflow:hidden;transition:max-height 0.3s ease,padding 0.3s ease}
-.faq.open .faq-a{max-height:400px;padding-bottom:1.4rem}
-.faq-a p{font-size:0.86rem;color:var(--muted2);line-height:1.7;padding-right:3rem}
-
 /* ═══ BOTTOM CTA ═══ */
 .bottom-cta{text-align:center;padding:5rem 2rem;background:linear-gradient(160deg,var(--d1),#0d0500 60%,var(--black));border-top:1px solid var(--border);position:relative;overflow:hidden}
 .bottom-cta::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 50% 100%,rgba(250,80,0,0.1),transparent 70%);pointer-events:none}
@@ -286,7 +269,6 @@ footer{background:var(--d1);border-top:1px solid var(--border);padding:2.5rem 3r
     <a href="#how" data-i18n="nav_how">How it works</a>
     <a href="#leaderboard" data-i18n="nav_lb">Leaderboard</a>
     <a href="#why" data-i18n="nav_why">Why WeTrade</a>
-    <a href="#faq" data-i18n="nav_faq">FAQ</a>
   </div>
   <div class="nav-right">
     <a href="https://portal.wetrade.com/login?language=en" class="btn-ghost portal-link" data-i18n="nav_login">Log In</a>
@@ -524,37 +506,6 @@ footer{background:var(--d1);border-top:1px solid var(--border);padding:2.5rem 3r
       </tr>
     </tbody>
   </table>
-</section>
-
-<!-- FAQ -->
-<section class="sec" id="faq">
-  <div class="sec-head">
-    <div class="sec-label" data-i18n="sec_faq_lbl">? Common questions</div>
-    <h2 class="sec-h2"><span data-i18n="sec_faq_h_1">The</span> <span class="acc" data-i18n="sec_faq_h_2">honest</span> <span data-i18n="sec_faq_h_3">answers.</span></h2>
-  </div>
-
-  <div class="faq-list">
-    <div class="faq open">
-      <button class="faq-q"><span class="faq-qt" data-i18n="faq1_q">Is my money safe?</span><span class="faq-icon"></span></button>
-      <div class="faq-a"><p data-i18n="faq1_a">Your funds are held in segregated accounts at tier-1 banks — kept separate from WeTrade's operating capital. We're regulated by the Labuan Financial Services Authority (Licence MB/22/0100). Every account includes negative balance protection, so you can never owe more than you deposited.</p></div>
-    </div>
-    <div class="faq">
-      <button class="faq-q"><span class="faq-qt" data-i18n="faq2_q">How fast are withdrawals?</span><span class="faq-icon"></span></button>
-      <div class="faq-a"><p data-i18n="faq2_a">24 hours via card. Same day via local payment methods (Pix, GCash, DANA, TrueMoney, and others by region). Bank wires take 2–3 business days. Your first withdrawal every month is free.</p></div>
-    </div>
-    <div class="faq">
-      <button class="faq-q"><span class="faq-qt" data-i18n="faq3_q">Are there any hidden fees?</span><span class="faq-icon"></span></button>
-      <div class="faq-a"><p data-i18n="faq3_a">No. Spreads are the cost — we don't charge commissions on most instruments. Copy Trading is free. Your first monthly withdrawal is free. No inactivity fees for the first 12 months.</p></div>
-    </div>
-    <div class="faq">
-      <button class="faq-q"><span class="faq-qt" data-i18n="faq4_q">How long does account verification take?</span><span class="faq-icon"></span></button>
-      <div class="faq-a"><p data-i18n="faq4_a">About 30 minutes during business hours. Upload your ID and a proof of address from your phone. Most approvals come through while you're still setting up your first deposit.</p></div>
-    </div>
-    <div class="faq">
-      <button class="faq-q"><span class="faq-qt" data-i18n="faq5_q">What's the minimum deposit?</span><span class="faq-icon"></span></button>
-      <div class="faq-a"><p data-i18n="faq5_a">$10 USD. We set it deliberately low so you can test things in live markets before committing real capital. Scale up on your own terms, when you're ready.</p></div>
-    </div>
-  </div>
 </section>
 
 <!-- BOTTOM CTA -->
@@ -1014,14 +965,7 @@ document.querySelectorAll('.lang-opt').forEach(btn => {
 });
 
 // FAQ accordion — one open at a time
-document.querySelectorAll('.faq-q').forEach(q => {
-  q.addEventListener('click', () => {
-    const faq = q.closest('.faq');
-    const wasOpen = faq.classList.contains('open');
-    document.querySelectorAll('.faq').forEach(f => f.classList.remove('open'));
-    if (!wasOpen) faq.classList.add('open');
-  });
-});
+// (FAQ section removed — handler kept as no-op placeholder)
 
 /* ═════════ INIT ═════════ */
 (function init() {
